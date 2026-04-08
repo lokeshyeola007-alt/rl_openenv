@@ -11,6 +11,9 @@ dependencies = [
   "openenv-core",
 ]
 
+[project.scripts]
+server = "server.app:main"
+
 [build-system]
 requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
@@ -20,4 +23,4 @@ py-modules = ["inference"]
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["dependency_mitigate*"]
+include = ["dependency_mitigate*", "server*"]
