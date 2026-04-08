@@ -1,6 +1,4 @@
 spec_version: 1
 name: dependency_mitigate
-type: space
-runtime: fastapi
-app: dependency_mitigate.server.app:app
-port: 7860
+type: environment
+entrypoint: server.app:app
