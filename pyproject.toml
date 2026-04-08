@@ -1,0 +1,23 @@
+[project]
+name = "dependency-mitigate"
+version = "0.1.0"
+description = "Deterministic OpenEnv environment for release-safe dependency risk mitigation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "openai",
+  "uvicorn",
+  "fastapi",
+  "openenv-core",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["inference"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dependency_mitigate*"]
